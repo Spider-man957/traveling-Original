@@ -1,0 +1,38 @@
+main {
+  width: 1200px;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.Hero {
+  width: 900px;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  // box-shadow: 0 0 8px 8px rgba(0, 0, 0, 0.15),
+  //   inset 0 0 8px 8px rgba(0, 0, 0, 0.15);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  position: relative;
+}
+.hero_img-world {
+  width: 800px;
+  // margin-top: -80px;
+}
+.hero_div-desing {
+  img {
+    width: 24px;
+    position: absolute;
+  }
+}
+.hero_img-desing-Italy {
+  top: 170px;
+  left: 440px;
+}
+.hero_img-desing-Egipt {
+  top: 210px;
+  left: 475px;
+}

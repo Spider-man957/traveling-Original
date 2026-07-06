@@ -1,0 +1,27 @@
+@import "./components/normalise";
+@import "./components/footer";
+@import "./components/header";
+@import "./components/hero";
+@import "./components/section1";
+@import "./components/states";
+.container {
+  width: 1200px;
+  min-height: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(157, 239, 212);
+  box-shadow: 0 0 5px 5px rgb(157, 239, 212);
+
+  position: relative;
+  z-index: -100;
+}
+body {
+  padding: 0;
+  width: 1200px;
+  margin: 0 auto;
+  height: auto;
+  position: relative;
+  z-index: -10000;
+}

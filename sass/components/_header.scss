@@ -1,0 +1,110 @@
+.header {
+  padding: 0;
+  width: 700px;
+  height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 12px;
+  border-radius: 0 0 15px 15px;
+  box-shadow: 0 0 5px 5px rgb(87, 143, 125);
+  background: linear-gradient(
+    to right,
+    rgba(122, 194, 212, 0.7) 40%,
+    rgb(0, 0, 0) 60%
+  );
+  position: relative;
+  overflow: hidden;
+  z-index: -10;
+  margin-bottom: 50px;
+  .logo {
+    width: 140px;
+    color: rgb(24, 106, 120);
+    font-size: 17px;
+    font-family: Montserrat;
+    font-weight: 500;
+    animation-name: logoText;
+    animation-delay: 0.3s;
+    animation-duration: 1.5s;
+    animation-fill-mode: forwards;
+    opacity: 0;
+    .logo_p {
+      font-size: 15px;
+      color: rgb(14, 93, 104);
+      font-family: Montserrat Alternates;
+    }
+  }
+  img {
+    height: 50px;
+    position: absolute;
+  }
+}
+@keyframes logoText {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.logo-img {
+  position: absolute;
+  height: 75px;
+  animation-name: flyingAirplane;
+  animation-duration: 1.6s;
+  bottom: 14px;
+  left: 90px;
+  rotate: 15deg;
+}
+@keyframes flyingAirplane {
+  0% {
+    bottom: -10px;
+    left: 3px;
+  }
+  100% {
+    bottom: 14px;
+    left: 90px;
+    rotate: 15deg;
+  }
+}
+.header-text {
+  width: 200px;
+  font-size: 12px;
+  color: rgb(223, 213, 180);
+  font-family: Montserrat Alternates;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.header_decor-img {
+  width: 240px;
+  height: 75px;
+  position: absolute;
+  left: -120px;
+  z-index: -3;
+  background-image: url(/img/sun.png);
+  background-size: cover;
+}
+.header_img-clouds {
+  right: 350px;
+  top: -5px;
+  &-2 {
+    left: 170px;
+    top: 0px;
+  }
+  &-3 {
+    left: 97px;
+    top: -7px;
+  }
+}
+.header_img-city {
+  width: 300px;
+  height: 50px;
+  right: 0;
+  bottom: -10px;
+}
+.header_img-moon {
+  width: 48px;
+  height: 35px;
+  right: 240px;
+  top: -5px;
+}
