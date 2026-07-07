@@ -114,7 +114,7 @@ ul {
   /* justify-content: space-between; */
   margin-bottom: 30px;
   background-color: #ffffff90;
-  box-shadow: 0 0 5px 5px rgba(255, 255, 255, 0.7);
+  box-shadow: 0 0 3px 3px rgba(255, 255, 255, 0.7);
   border-radius: 25px;
   padding: 25px 0 25px 0;
   animation: startAnimationCity-info 0.9s forwards;
@@ -152,7 +152,7 @@ ul {
   align-items: center;
   justify-content: space-between;
   background-color: #00000090;
-  box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.7);
+  box-shadow: 0 0 3px 3px rgba(0, 0, 0, 0.7);
   padding: 25px;
   color: rgb(240, 253, 255);
   border-radius: 25px;
